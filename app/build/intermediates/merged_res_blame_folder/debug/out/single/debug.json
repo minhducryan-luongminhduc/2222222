@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-merged_res-28:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-main-30:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.phukilaptop.app-merged_res-28:/layout_activity_bao_cao.xml.flat",
+        "source": "com.example.phukilaptop.app-main-30:/layout/activity_bao_cao.xml"
+    },
+    {
+        "merged": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-merged_res-28:\\layout_activity_bao_cao.xml.flat",
+        "source": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-main-30:\\layout\\activity_bao_cao.xml"
+    },
+    {
+        "merged": "com.example.phukilaptop.app-merged_res-28:/layout_item_loai_phu_kien.xml.flat",
+        "source": "com.example.phukilaptop.app-main-30:/layout/item_loai_phu_kien.xml"
+    },
+    {
+        "merged": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-merged_res-28:\\layout_activity_loai_phu_kien.xml.flat",
+        "source": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-main-30:\\layout\\activity_loai_phu_kien.xml"
+    },
+    {
+        "merged": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-merged_res-28:\\layout_item_loai_phu_kien.xml.flat",
+        "source": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-main-30:\\layout\\item_loai_phu_kien.xml"
+    },
+    {
+        "merged": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-merged_res-28:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-main-30:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-merged_res-28:\\layout_activity_phu_kien.xml.flat",
+        "source": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-main-30:\\layout\\activity_phu_kien.xml"
+    },
+    {
+        "merged": "com.example.phukilaptop.app-merged_res-28:/layout_activity_phu_kien.xml.flat",
+        "source": "com.example.phukilaptop.app-main-30:/layout/activity_phu_kien.xml"
+    },
+    {
+        "merged": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-merged_res-28:\\layout_item_phu_kien.xml.flat",
+        "source": "C:\\Users\\PICO\\.gradle\\daemon\\8.3\\com.example.phukilaptop.app-main-30:\\layout\\item_phu_kien.xml"
+    }
+]

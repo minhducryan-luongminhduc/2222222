@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- Bộ lọc -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp">
+
+        <!-- BC1: Theo loại -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋 Liệt kê phụ kiện theo loại"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:textSize="14sp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp">
+
+            <Spinner
+                android:id="@+id/spinnerLoai"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnTheoLoai"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Xem"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#1565C0"/>
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginVertical="12dp"/>
+
+        <!-- BC2: MacBook < 500k -->
+        <Button
+            android:id="@+id/btnMacBook"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="🍎 Phụ kiện MacBook – giá dưới 500.000đ"
+            android:backgroundTint="#2E7D32"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginVertical="12dp"/>
+
+        <!-- BC3: Lọc khoảng giá -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💰 Lọc theo khoảng giá (VNĐ)"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:textSize="14sp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="6dp">
+
+            <EditText
+                android:id="@+id/etGiaMin"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="40dp"
+                android:hint="Từ"
+                android:inputType="numberDecimal"
+                android:maxLines="1"
+                android:textSize="13sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" – "
+                android:textSize="16sp"
+                android:paddingHorizontal="4dp"/>
+
+            <EditText
+                android:id="@+id/etGiaMax"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="40dp"
+                android:hint="Đến"
+                android:inputType="numberDecimal"
+                android:maxLines="1"
+                android:textSize="13sp"/>
+
+            <Button
+                android:id="@+id/btnLocGia"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Lọc"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#6A1B9A"/>
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginVertical="12dp"/>
+
+        <!-- BC4: Tổng giá trị theo loại -->
+        <Button
+            android:id="@+id/btnTongGia"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="📊 Tổng giá trị tồn kho theo loại"
+            android:backgroundTint="#00838F"/>
+    </LinearLayout>
+
+    <!-- Kết quả -->
+    <TextView
+        android:id="@+id/tvSoLuong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chọn loại hoặc nhấn nút để xem kết quả"
+        android:textSize="13sp"
+        android:textColor="#555555"
+        android:paddingStart="16dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="6dp"
+        android:textStyle="italic"/>
+
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#E0E0E0"
+        android:dividerHeight="1dp"/>
+
+</LinearLayout>
+

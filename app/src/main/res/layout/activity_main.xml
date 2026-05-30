@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🛒"
+        android:textSize="56sp"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quản Lý Phụ Kiện\nLaptop"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnLoai"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="📂  Quản lý Loại Phụ Kiện"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#1565C0"/>
+
+    <Button
+        android:id="@+id/btnPhuKien"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🖱️  Quản lý Phụ Kiện"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#0288D1"/>
+
+    <Button
+        android:id="@+id/btnBaoCao"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="📊  Báo Cáo / Truy Vấn"
+        android:textSize="16sp"
+        android:backgroundTint="#00897B"/>
+
+</LinearLayout>
+
